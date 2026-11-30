@@ -1,14 +1,15 @@
-class Student:
-    college = "PESCE"
+def palindrome(s, start, end):
+    if start ==end:
+        return True
 
-    @classmethod
-    def change_college(cls, new_college):
-       cls.college = new_college
-       return new_college
+    if s[start] != s[end]:
+        return False
 
+    return palindrome(s, start + 1, end - 1)
 
-s1 = Student()
+s = input("Enter a string: ")
 
-print(s1.change_college("MIT"))
-
-print(Student.college)
+if palindrome(s, 0, len(s) - 1):
+    print("Palindrome")
+else:
+    print("Not a palindrome")
