@@ -1,0 +1,4 @@
+
+Hello
+ನಮಸ್ಕಾರ
+Python
